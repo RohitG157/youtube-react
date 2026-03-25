@@ -1,0 +1,141 @@
+[
+  {
+    "id": 1,
+    "author": "Rohit",
+    "comment": "Top level comment 1",
+    "likes": 120,
+    "time": "2 days ago",
+    "replies": [
+      {
+        "id": 2,
+        "author": "Aman",
+        "comment": "Level 1 reply",
+        "likes": 12,
+        "time": "1 day ago",
+        "replies": [
+          {
+            "id": 3,
+            "author": "Neha",
+            "comment": "Level 2 reply",
+            "likes": 5,
+            "time": "22 hrs ago",
+            "replies": [
+              {
+                "id": 4,
+                "author": "Vikas",
+                "comment": "Level 3 reply",
+                "likes": 2,
+                "time": "20 hrs ago",
+                "replies": [
+                  {
+                    "id": 5,
+                    "author": "Pooja",
+                    "comment": "Level 4 reply",
+                    "likes": 1,
+                    "time": "18 hrs ago",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "author": "Karan",
+            "comment": "Another level 2 reply",
+            "likes": 3,
+            "time": "21 hrs ago",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "author": "Riya",
+        "comment": "Second level 1 reply",
+        "likes": 8,
+        "time": "19 hrs ago",
+        "replies": [
+          {
+            "id": 8,
+            "author": "Mohit",
+            "comment": "Deep nested reply",
+            "likes": 2,
+            "time": "18 hrs ago",
+            "replies": [
+              {
+                "id": 9,
+                "author": "Ankit",
+                "comment": "Level 3 again",
+                "likes": 0,
+                "time": "17 hrs ago",
+                "replies": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "author": "Suresh",
+    "comment": "Top level comment 2",
+    "likes": 50,
+    "time": "3 days ago",
+    "replies": [
+      {
+        "id": 11,
+        "author": "Priya",
+        "comment": "Reply chain start",
+        "likes": 4,
+        "time": "2 days ago",
+        "replies": [
+          {
+            "id": 12,
+            "author": "Tarun",
+            "comment": "Nested 2",
+            "likes": 2,
+            "time": "1 day ago",
+            "replies": [
+              {
+                "id": 13,
+                "author": "Simran",
+                "comment": "Nested 3",
+                "likes": 1,
+                "time": "10 hrs ago",
+                "replies": [
+                  {
+                    "id": 14,
+                    "author": "Deepak",
+                    "comment": "Nested 4",
+                    "likes": 0,
+                    "time": "8 hrs ago",
+                    "replies": [
+                      {
+                        "id": 15,
+                        "author": "Nisha",
+                        "comment": "Nested 5 (very deep)",
+                        "likes": 0,
+                        "time": "5 hrs ago",
+                        "replies": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "author": "Rahul",
+    "comment": "Top level comment 3 (no replies)",
+    "likes": 6,
+    "time": "1 day ago",
+    "replies": []
+  }
+]
